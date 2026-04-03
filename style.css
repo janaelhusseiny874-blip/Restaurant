@@ -1,0 +1,305 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/************************************ Home ***********************************/
+#Home {
+    background-image:url(images/home_bg.jpeg);
+    background-size: cover;
+    background-position:center;
+    height: 100vh;
+
+}
+nav {
+    display: flex;
+    justify-content: space-between;   
+    padding: 20px 100px;
+}
+nav img{
+    width: 90px;
+}
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+nav ul li {
+    list-style: none;
+    padding-top: 30px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+}
+li :hover {
+    background-color: rgb(245, 102, 0);
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: 1px white solid;
+}
+
+/************************************ content ***********************************/
+
+#content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+#content span {
+    color: rgb(245, 102, 0);
+}
+#content h1 {
+    font-size: 60px;
+    padding-top: 150px;
+    padding-bottom: 10px;
+}
+#content button {
+    color: white;
+    text-decoration: none;
+    border: 2px white solid;
+    border-radius: 25px;
+    padding: 15px 25px;
+    margin: 70px;
+    cursor: pointer;
+    background: transparent;
+} 
+#content button:hover {
+    background-color: rgb(245, 102, 0);
+}
+
+
+
+/************************************ about section ***********************************/
+
+
+
+#about-section {
+    background-color: rgb(216, 216, 216);
+    height: auto;
+}
+.top {
+    padding: 30px;
+    text-align: center;
+    text-transform: capitalize;
+}
+#about-section .top h1 {
+    color: rgb(245, 102, 0);
+}
+.section {
+    gap: 200px;
+    display: flex;
+    margin: auto;
+    width: 95%;
+}
+#about-section button {
+    background-color: rgb(245, 102, 0);
+    border: 1px white solid;
+    padding: 10px ;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: white;
+    cursor: pointer;
+
+}
+
+
+
+/************************************ offers section ***********************************/
+
+#offers-section {
+    background-image:url(images/offer-background.jpg) ;
+    padding-bottom:30px ;
+}
+#offers-section .title {
+    color: rgb(245, 102, 0);
+    text-align: center;
+    padding: 20px;
+}
+#offers-section .title p {
+    padding-top: 10px;
+    color: white;
+}
+.offers-items{
+    display: flex; 
+    text-align: center;
+}
+#offers-section .item h3 {
+    color: rgb(245, 102, 0);
+    padding-top: 20px;
+}
+#offers-section .item p {
+    color: white;
+    padding-top: 20px;
+}
+#offers-section .item span {
+    color: rgb(245, 102, 0);
+    padding-left: 10px;
+}
+
+/************************************ menu section ***********************************/
+
+#menu-section {
+    background-color: rgb(216, 216, 216);
+    padding: 30px;
+}
+#menu-section .title {
+    text-align: center;
+}
+#menu-section .title h1 {
+    color: rgb(245, 102, 0);
+}
+#menu-section .title p {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#menu-section .title1 h3{
+    display: flex;
+    justify-content: space-between;
+}
+#menu-section .title1 h3 span{
+    color: rgb(245, 102, 0)
+}
+#menu-section .all{
+    display: flex;
+    justify-content: space-evenly;
+}
+#menu-section img {
+    width: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+}
+#menu-section .item {
+    display: flex;
+    padding: 20px;
+}
+#menu-section .item .title1{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+#menu-section .item .title1 p{
+    color: rgb(95, 93, 93);
+}
+
+/************************************ daytime section ***********************************/
+#daytime-section {
+    background-image: url(images/daytime_bg.jpeg);
+    padding: 10px;
+    color: white;
+    
+    
+}
+#daytime-section .items{
+    display: flex; 
+    justify-content: space-evenly; 
+    text-align: center; 
+    padding-top: 25px;
+}
+#daytime-section p {
+    color: black;
+}
+#daytime-section span {
+    color: white;
+}
+#daytime-section h2 {
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+
+/************************************ gallery section ***********************************/
+
+#gallery-section {
+    padding: 30px;
+
+}
+#gallery-section .items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    
+}
+#gallery-section img {
+    width: 25%;
+    height: 310px;
+    border-radius: 10px;
+    opacity: 0.8;
+    transition: transform 0.3s ease;
+}
+#gallery-section img:hover {
+    opacity: 1;
+    transform:scale(1.08) ;
+
+}
+
+
+/************************************ contact section ***********************************/
+
+#contact-section {
+    background-image: url(images/offer-background.jpg);
+    padding: 30px;
+}
+#contact-section .items {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+
+}
+#contact-section form {
+    display: flex;
+    flex-direction: column;
+
+}
+#contact-section h2 {
+    color: rgb(245, 102, 0);
+    padding: 25px;
+    
+}
+
+#contact-section input ,textarea {
+    width: 350px;
+    height: 25px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+#contact-section button {
+    padding: 10px 20px;
+    width: 150px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(245, 102, 0);
+    border: 1px white solid;
+    margin: 13px;
+}
+
+#contact-section span:hover{
+    color: rgb(245, 102, 0);
+    
+}
+
+
+
+
+
+
+/************************************ footer section ***********************************/
+
+
+#footer {
+    background-image: url(images/daytime_bg.jpeg);
+    height: 40px;
+    width: 99vw;
+    text-align: center;
+    padding-top: 18px;
+}
+#footer span{
+    color: rgb(245, 102, 0);
+}
+
+
+/***************************************  END  ***********************************/
